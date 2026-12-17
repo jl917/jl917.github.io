@@ -37684,7 +37684,6 @@ getWeather(city);
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 디자인 감각 |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | UI/UX |
 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md/tree/main) | 디자인 문서 |
-| [remotion-dev/skills](https://github.com/remotion-dev/skills) | 영상 생성 |
 | [PleasePrompto/notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill) | NotebookLM |
 | [obra/superpowers](https://github.com/obra/superpowers) | 범용 모음 |
 | [othmanadi/planning-with-files](https://github.com/othmanadi/planning-with-files) | 파일 기반 계획 |
@@ -37719,11 +37718,8 @@ getWeather(city);
 | [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) | 한국인을 위한 스킬 모음 (KTX·로또·당근·쿠팡·정부24·홈택스 등 국내 서비스 연동 125종) |
 | [yfe404/web-scraper](https://github.com/yfe404/web-scraper) | 웹 스크래핑 |
 | [justlovemaki/LumaRescue](https://github.com/justlovemaki/LumaRescue) | 사진 보정 (노출·색감·구도·선명도 개선) |
-| [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) | AI 숏드라마 제작 (캐릭터·대본·미술 설정·콘티까지 5단계 파이프라인) |
 | [zenstory-ai/oh-story-claudecode](https://github.com/zenstory-ai/oh-story-claudecode) | 웹소설 집필 (시장 분석·초고 작성·AI 티 제거·표지 생성까지 13개 스킬) |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 과학 연구 스킬 모음 (생물·화학·의학·신약개발 등 170여 종 + 공공 과학 DB 연동) |
-| [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) | Higgsfield AI 이미지·영상 생성 (브랜드 아이덴티티·제품 사진·상세페이지·유튜브 썸네일 등) |
-| [dexhunter/seedance2-skill](https://github.com/dexhunter/seedance2-skill) | Seedance 2.0 영상 생성 프롬프트 작성 (광고·드라마·뮤직비디오·교육 템플릿) |
 | [DaoYiSec/SecSkills](https://github.com/DaoYiSec/SecSkills) | 보안 스킬·MCP·에이전트 큐레이션 (모의해킹·취약점 스캔·코드 감사·CTF·리버싱 등 100여 종) |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools를 에이전트에 연결 (브라우저 조작·디버깅·성능 분석, MCP) |
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Google Stitch MCP 서버와 함께 쓰는 UI 디자인 스킬 모음 |
@@ -37735,7 +37731,36 @@ getWeather(city);
 | [shahab7e/ux-skill](https://github.com/shahab7e/ux-skill) | UX 전문가 지식 기반 리뷰 (사용성·접근성·폼·다크 패턴·AI 인터페이스) |
 | [narenkatakam/ux-audit](https://github.com/narenkatakam/ux-audit) | UX 원칙 및 컴포넌트 검사 (원칙 12개·컴포넌트 체크리스트 7종) |
 | [jalaalrd/full-stack-audit](https://github.com/jalaalrd/full-stack-audit) | 웹서비스 종합 진단 (보안·UX·컴플라이언스 등 90개 항목) |
+| [bovinphang/frontend-craft](https://github.com/bovinphang/frontend-craft) | 프론트엔드 엔지니어링 워크플로우 (React·Vue·Next.js·Nuxt 컨벤션·디자인 구현·리뷰·테스트, 스킬 74종·에이전트 14종, Figma 등 디자인 툴 MCP 연동) |
+| [ibelick/skills](https://github.com/ibelick/skills) | UI 품질 개선 스킬 모음 (baseline-ui·improve-ui·접근성·메타데이터·모션 성능 수정, DESIGN.md 생성, 디자인 취향 추출, 제품 스크린샷·영상 촬영 등 15종) |
+| [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) | 코딩 에이전트로 Android·Google TV 정리 (Wi-Fi로 광고·블로트웨어 제거, Apple TV 스타일 홈 화면) |
 
+
+## 영상 관련 스킬
+
+| 스킬 | 용도 |
+|---|---|
+| [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | 영상 역분석 — 샷 단위로 실사 촬영·AI 생성·코드 제작 여부를 판별하고 복제 방법을 VIDEO.md 형식으로 정리 |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) | Remotion(React)으로 코드 기반 영상 생성 |
+| [nexu-io/openmotion](https://github.com/nexu-io/openmotion) | 레퍼런스 영상을 브랜드 키트로 편집 가능한 모션 그래픽으로 변환, 유튜브·쇼츠·릴스·틱톡용 MP4 출력 (Motion.md 가이드 300여 종, 에이전트 22종 지원) |
+| [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) | AI 숏드라마 제작 (캐릭터·대본·미술 설정·콘티까지 5단계 파이프라인) |
+| [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) | Higgsfield AI 이미지·영상 생성 (브랜드 아이덴티티·제품 사진·상세페이지·유튜브 썸네일 등) |
+| [dexhunter/seedance2-skill](https://github.com/dexhunter/seedance2-skill) | Seedance 2.0 영상 생성 프롬프트 작성 (광고·드라마·뮤직비디오·교육 템플릿) |
+
+## 게임관련 스킬
+
+기획부터 홍보까지 게임 제작 전 과정을 덮는 62개 스킬입니다. 같은 저장소의 스킬은 저장소 주소 하나로 묶었습니다.
+
+| 저장소 | 스킬 수 | 용도 |
+|---|---|---|
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 19 | 게임 개발 범용 (플랫폼·장르·AI·카메라·셰이더·타격감 등). `game-development` 가 하위 스킬로 안내하는 라우터 |
+| [scenario-labs/skills](https://github.com/scenario-labs/skills) | 21 | Scenario MCP 기반 이미지·스프라이트·오디오·영상 생성 (`scenario-*`) |
+| [openai/plugins — game-studio](https://github.com/openai/plugins/tree/main/plugins/game-studio) | 9 | 브라우저 게임 제작 (Phaser·Three.js·R3F, UI, 에셋 파이프라인, 자동 플레이테스트) |
+| [openai/skills](https://github.com/openai/skills) | 2 | `imagegen` (이미지 생성), `playwright` (브라우저 자동화) |
+| [anthropics/skills — frontend-design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | 1 | 기본 템플릿처럼 보이지 않는 UI |
+| [AngChow/gpt-image-2-style-library](https://github.com/AngChow/gpt-image-2-style-library) | 1 | 화풍 선택 + gpt-image-2 프롬프트 작성 |
+| [composable-tu/weixin-miniprogram-dev-skill](https://github.com/composable-tu/weixin-miniprogram-dev-skill) | 8 | 위챗 개발자 도구 조작 (`miniprogram-dev-skill` + 하위 스킬 7종) |
+| [샤오홍슈 小工具 문서](https://miniapp-sandbox.xiaohongshu.com/minitool/doc) | 1 | `minitool-zip-builder` — 샤오홍슈 공식 배포 스킬로 공개 저장소가 없어 공식 문서로 연결 |
 
 
 
